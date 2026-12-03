@@ -1,13 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "IU7hJP9YtDM=",
+  "dgSpecHash": "B1BtzsvUvH4=",
   "success": true,
-  "projectFilePath": "D:\\TireShop\\Backend\\TireShop.csproj",
-  "expectedPackageFiles": [
-    "C:\\Users\\g.petrov\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.31\\microsoft.netcore.app.ref.8.0.31.nupkg.sha512",
-    "C:\\Users\\g.petrov\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.31\\microsoft.windowsdesktop.app.ref.8.0.31.nupkg.sha512",
-    "C:\\Users\\g.petrov\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.31\\microsoft.aspnetcore.app.ref.8.0.31.nupkg.sha512",
-    "C:\\Users\\g.petrov\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.31\\microsoft.netcore.app.host.win-x64.8.0.31.nupkg.sha512"
-  ],
+  "projectFilePath": "D:\\TireShop\\backend\\TireShop.csproj",
+  "expectedPackageFiles": [],
   "logs": []
 }

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TireShop")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bfe408f411d2bbc6d7efa525101e9854c28f0109")]
 [assembly: System.Reflection.AssemblyProductAttribute("TireShop")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TireShop")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
