@@ -1,86 +1,139 @@
 {
-  "tires": [
+  "Tires": [
     {
-      "id": 1,
-      "brand": "Michelin",
-      "name": "Primacy 4+",
-      "season": "Летни",
-      "size": "205/55 R16",
-      "price": 95,
-      "stock": 16
+      "Id": 1,
+      "Brand": "Michelin",
+      "Name": "Primacy 4\u002B",
+      "Season": "\u041B\u0435\u0442\u043D\u0438",
+      "Size": "205/55 R16",
+      "Price": 95,
+      "Stock": 15
     },
     {
-      "id": 2,
-      "brand": "Continental",
-      "name": "PremiumContact 7",
-      "season": "Летни",
-      "size": "225/45 R17",
-      "price": 119,
-      "stock": 12
+      "Id": 2,
+      "Brand": "Continental",
+      "Name": "PremiumContact 7",
+      "Season": "\u041B\u0435\u0442\u043D\u0438",
+      "Size": "225/45 R17",
+      "Price": 119,
+      "Stock": 10
     },
     {
-      "id": 3,
-      "brand": "Goodyear",
-      "name": "UltraGrip Performance 3",
-      "season": "Зимни",
-      "size": "205/55 R16",
-      "price": 105,
-      "stock": 20
+      "Id": 3,
+      "Brand": "Goodyear",
+      "Name": "UltraGrip Performance 3",
+      "Season": "\u0417\u0438\u043C\u043D\u0438",
+      "Size": "205/55 R16",
+      "Price": 105,
+      "Stock": 19
     },
     {
-      "id": 4,
-      "brand": "Bridgestone",
-      "name": "Blizzak LM005",
-      "season": "Зимни",
-      "size": "225/45 R17",
-      "price": 129,
-      "stock": 8
+      "Id": 4,
+      "Brand": "Bridgestone",
+      "Name": "Blizzak LM005",
+      "Season": "\u0417\u0438\u043C\u043D\u0438",
+      "Size": "225/45 R17",
+      "Price": 129,
+      "Stock": 8
     },
     {
-      "id": 5,
-      "brand": "Michelin",
-      "name": "CrossClimate 2",
-      "season": "Всесезонни",
-      "size": "205/55 R16",
-      "price": 112,
-      "stock": 14
+      "Id": 5,
+      "Brand": "Michelin",
+      "Name": "CrossClimate 2",
+      "Season": "\u0412\u0441\u0435\u0441\u0435\u0437\u043E\u043D\u043D\u0438",
+      "Size": "205/55 R16",
+      "Price": 112,
+      "Stock": 14
     },
     {
-      "id": 6,
-      "brand": "Pirelli",
-      "name": "Cinturato All Season SF3",
-      "season": "Всесезонни",
-      "size": "225/45 R17",
-      "price": 115,
-      "stock": 10
+      "Id": 6,
+      "Brand": "Pirelli",
+      "Name": "Cinturato All Season SF3",
+      "Season": "\u0412\u0441\u0435\u0441\u0435\u0437\u043E\u043D\u043D\u0438",
+      "Size": "225/45 R17",
+      "Price": 115,
+      "Stock": 10
     },
     {
-      "id": 7,
-      "brand": "Hankook",
-      "name": "Ventus Prime 4",
-      "season": "Летни",
-      "size": "195/65 R15",
-      "price": 68,
-      "stock": 24
+      "Id": 7,
+      "Brand": "Hankook",
+      "Name": "Ventus Prime 4",
+      "Season": "\u041B\u0435\u0442\u043D\u0438",
+      "Size": "195/65 R15",
+      "Price": 68,
+      "Stock": 24
     },
     {
-      "id": 8,
-      "brand": "Dunlop",
-      "name": "Winter Sport 5",
-      "season": "Зимни",
-      "size": "195/65 R15",
-      "price": 79,
-      "stock": 16
+      "Id": 8,
+      "Brand": "Dunlop",
+      "Name": "Winter Sport 5",
+      "Season": "\u0417\u0438\u043C\u043D\u0438",
+      "Size": "195/65 R15",
+      "Price": 79,
+      "Stock": 16
     },
     {
-      "id": 9,
-      "brand": "Goodyear",
-      "name": "Vector 4Seasons Gen-3",
-      "season": "Всесезонни",
-      "size": "215/60 R17",
-      "price": 125,
-      "stock": 12
+      "Id": 9,
+      "Brand": "Goodyear",
+      "Name": "Vector 4Seasons Gen-3",
+      "Season": "\u0412\u0441\u0435\u0441\u0435\u0437\u043E\u043D\u043D\u0438",
+      "Size": "215/60 R17",
+      "Price": 125,
+      "Stock": 12
     }
   ],
-  "orders": []
+  "Orders": [
+    {
+      "Id": 1,
+      "CreatedAt": "2026-12-03T11:11:50.9908245Z",
+      "Details": {
+        "CustomerName": "\u0413\u0435\u043E\u0440\u0433\u0438 \u041F\u0435\u0442\u0440\u043E\u0432",
+        "Email": "georgi11092004@gmail.com",
+        "Address": "\u0418\u0432\u0430\u043D \u0412\u0430\u0437\u043E\u0432 11",
+        "Items": [
+          {
+            "TireId": 1,
+            "Quantity": 1
+          }
+        ]
+      },
+      "Total": 95
+    },
+    {
+      "Id": 2,
+      "CreatedAt": "2026-12-03T11:41:08.791003Z",
+      "Details": {
+        "CustomerName": "\u0413\u0435\u043E\u0440\u0433\u0438 \u041F\u0435\u0442\u0440\u043E\u0432",
+        "Email": "georgi11092004@gmail.com",
+        "Address": "\u0418\u0432\u0430\u043D \u0412\u0430\u0437\u043E\u0432 11",
+        "Items": [
+          {
+            "TireId": 2,
+            "Quantity": 1
+          },
+          {
+            "TireId": 3,
+            "Quantity": 1
+          }
+        ]
+      },
+      "Total": 224
+    },
+    {
+      "Id": 3,
+      "CreatedAt": "2026-12-03T11:41:32.7179745Z",
+      "Details": {
+        "CustomerName": "\u0413\u0435\u043E\u0440\u0433\u0438 \u041F\u0435\u0442\u0440\u043E\u0432",
+        "Email": "georgi11092004@gmail.com",
+        "Address": "\u0418\u0432\u0430\u043D \u0412\u0430\u0437\u043E\u0432 11",
+        "Items": [
+          {
+            "TireId": 2,
+            "Quantity": 1
+          }
+        ]
+      },
+      "Total": 119
+    }
+  ]
 }

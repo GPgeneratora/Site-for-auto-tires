@@ -16,7 +16,7 @@
       "Season": "\u041B\u0435\u0442\u043D\u0438",
       "Size": "225/45 R17",
       "Price": 119,
-      "Stock": 12
+      "Stock": 10
     },
     {
       "Id": 3,
@@ -25,7 +25,7 @@
       "Season": "\u0417\u0438\u043C\u043D\u0438",
       "Size": "205/55 R16",
       "Price": 105,
-      "Stock": 20
+      "Stock": 19
     },
     {
       "Id": 4,
@@ -98,6 +98,42 @@
         ]
       },
       "Total": 95
+    },
+    {
+      "Id": 2,
+      "CreatedAt": "2026-12-03T11:41:08.791003Z",
+      "Details": {
+        "CustomerName": "\u0413\u0435\u043E\u0440\u0433\u0438 \u041F\u0435\u0442\u0440\u043E\u0432",
+        "Email": "georgi11092004@gmail.com",
+        "Address": "\u0418\u0432\u0430\u043D \u0412\u0430\u0437\u043E\u0432 11",
+        "Items": [
+          {
+            "TireId": 2,
+            "Quantity": 1
+          },
+          {
+            "TireId": 3,
+            "Quantity": 1
+          }
+        ]
+      },
+      "Total": 224
+    },
+    {
+      "Id": 3,
+      "CreatedAt": "2026-12-03T11:41:32.7179745Z",
+      "Details": {
+        "CustomerName": "\u0413\u0435\u043E\u0440\u0433\u0438 \u041F\u0435\u0442\u0440\u043E\u0432",
+        "Email": "georgi11092004@gmail.com",
+        "Address": "\u0418\u0432\u0430\u043D \u0412\u0430\u0437\u043E\u0432 11",
+        "Items": [
+          {
+            "TireId": 2,
+            "Quantity": 1
+          }
+        ]
+      },
+      "Total": 119
     }
   ]
 }

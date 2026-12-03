@@ -15,7 +15,7 @@ public class TireService
     }
     public List<Tire> GetAll()
     {
-        lock (sync) { return data.Tires.Select(t => new Tire { Id=t.Id, Brand=t.Brand, Name=t.Name, Season=t.Season, Size=t.Size, Price=t.Price, Stock=t.Stock }).ToList(); }
+        lock (sync) { return data.Tires.Select(t => new Tire { Id = t.Id, Brand = t.Brand, Name = t.Name, Season = t.Season, Size = t.Size, Price = t.Price, Stock = t.Stock }).ToList(); }
     }
     public Order CreateOrder(OrderRequest request)
     {
