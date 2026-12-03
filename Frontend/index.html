@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TirePoint | Автомобилни гуми</title><link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header><a class="logo" href="#">TIRE<span>POINT.</span></a><nav><a href="#home">Начало</a><a href="#catalog">Каталог</a><a href="#about">За нас</a></nav><button id="openCart" class="cart-button">Количка (<span id="cartCount">0</span>)</button></header>
+<main>
+<section class="hero" id="home"><div class="hero-copy"><p class="eyebrow">ТВОЯТ ПЪТ. ТВОЯТ ИЗБОР.</p><h1>Сцепление без<br><span>компромиси.</span></h1><p>Открий подходящите гуми за всеки сезон и всяко пътуване. Водещи марки, ясни цени и лесна поръчка.</p><a class="primary" href="#catalog">Разгледай гумите →</a></div><img src="tire.svg" alt="Стилизирана автомобилна гума"></section>
+<section class="benefits"><div>01 / <b>Водещи марки</b></div><div>02 / <b>За всеки сезон</b></div><div>03 / <b>Лесна поръчка</b></div></section>
+<section id="catalog" class="catalog"><p class="eyebrow">НАМЕРИ СВОИТЕ ГУМИ</p><h2>Нашият каталог</h2><div class="filters"><label>Търсене<input id="search" placeholder="Марка или модел"></label><label>Сезон<select id="season"><option value="">Всички сезони</option><option>Летни</option><option>Зимни</option><option>Всесезонни</option></select></label><label>Размер<select id="size"><option value="">Всички размери</option></select></label><label>Подреждане<select id="sort"><option value="">По подразбиране</option><option value="asc">Най-ниска цена</option><option value="desc">Най-висока цена</option></select></label></div><p id="status" role="status">Зареждане...</p><div id="products" class="products"></div></section>
+<section id="about" class="about"><h2>За TirePoint</h2><p>Онлайн магазин за автомобилни гуми с удобен каталог и избор според сезона и размера. Това е демонстрационен учебен проект — не извършва реални плащания или доставки.</p></section>
+</main><footer>© 2026 TirePoint · Учебен проект</footer>
+<dialog id="cart"><div class="dialog-head"><h2>Твоята количка</h2><button id="closeCart" aria-label="Затвори">✕</button></div><div id="cartItems"></div><p class="total">Общо: <strong id="total">0 €</strong></p><form id="orderForm"><h3>Данни за доставка</h3><label>Име<input name="customerName" required maxlength="100"></label><label>Имейл<input name="email" type="email" required maxlength="150"></label><label>Адрес<input name="address" required maxlength="250"></label><button class="primary" type="submit">Потвърди поръчката</button></form><p id="orderMessage" role="status"></p></dialog>
+</body></html>
